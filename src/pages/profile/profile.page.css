@@ -1,0 +1,43 @@
+main {
+  width: 80%;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 40px;
+  background: #fff;
+  border: 1px solid #ddd;
+  filter: grayscale(70%);
+  text-align: center;
+}
+
+.cv-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  filter: none; 
+  border: 3px solid #82c4ff;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+}
+
+.cv-name {
+  font-size: 1.8em;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #004080;
+}
+
+
+.cv-description {
+  font-size: 1em;
+  font-style: italic;
+  margin-bottom: 16px;
+  color: #555;
+}
+
+main p {
+  font-size: 0.95em;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  color: #333;
+}

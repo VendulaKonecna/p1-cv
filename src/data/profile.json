@@ -1,84 +1,108 @@
 {
-    "personalInfo": {
-        "name": "Šimon Janča",
-        "email": "sjiamnocna@gmail.com",
-        "phone": "+420 776 325 381",
-        "website": "www.jancsi.cz",
-        "photoSrc": "https://cdn.builder.io/api/v1/image/assets%2Fac51e69ef16e4f8fbc1a1df6a44edf61%2Ff7665f44911a4cbdb8509100ab1f27ad?format=webp&format=webp&width=2000"
+"personalInfo": {
+  "name": "Vendula Konečná",
+  "email": "VendaKonecna@gmail.com",
+  "phone": "+420 777 777 777",
+  "website": "www.vendulakonecna.cz",
+  "photoSrc": "https://media.licdn.com/dms/image/v2/D4E03AQFPu0WzI_VlIw/profile-displayphoto-crop_800_800/B4EZoRLyv3IMAI-/0/1761224896034?e=1763596800&v=beta&t=twlfjDMTkqRXJySrwQgPSVHMnjhxXieNwlpONH2D1Ko"
     },
-    "jobs": [
-        {
-            "id": 1,
-            "icon": "https://cdn-icons-png.flaticon.com/512/906/906343.png",
-            "title": "Frontend Developer – ABC s.r.o.",
-            "period": "2023 / 01 – 2025 / 03",
-            "description": "Na této pozici jsem se podílel na vývoji webových aplikací a mobilních aplikací a kopal kanály a nasazoval jsem na ně víka.",
-            "skills": [
-                "HTML",
-                "CSS",
-                "JavaScript",
-                "React",
-                "Go",
-                "Node.js",
-                "PHP",
-                "Git",
-                "GitHub",
-                "Gitlab",
-                "VSCode"
-            ]
-        },
-        {
-            "id": 2,
-            "icon": "https://cdn-icons-png.flaticon.com/512/906/906175.png",
-            "title": "Web Designer – Freelance",
-            "period": "2021 / 05 – 2022 / 12",
-            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-            "skills": [
-                "HTML",
-                "CSS",
-                "JavaScript",
-                "React",
-                "Go",
-                "Node.js",
-                "PHP",
-                "Git",
-                "GitHub",
-                "Gitlab",
-                "VSCode"
-            ]
-        }
-    ],
-    "metadata": {
+"projects": [
+  {
+    "id": 0,
+    "title": "Osobní stránky",
+    "description": "Osobnní portfolio, které obsahuje přehled mých webových projektů a dovedností. Vzniklo jako praktický projekt během kurzu React.",
+    "photo": "/personalWeb.png",
+    "skills": ["CSS", "React", "Git"],
+    "links": [
+  {
+    "label": "GitHub",
+    "url": "#"
+  }
+]
+  },
+  {
+    "id": 1,
+    "title": "Cafe Lora",
+    "description": "Webová aplikace pro kavárnu, umožňující objednávku kávy. Jde o předpřipravený projekt v rámci kurzu JavaScript 2 od Czechitas. Cílem bylo doplnit JavaScriptovou část podle zadaní.",
+    "photo": "/cafeLora.png",
+    "skills": ["JavaScript", "API"],
+    "links": [
+  {
+    "label": "GitHub",
+    "url": "https://github.com/VendulaKonecna/CafeLora"
+  }
+]
+  },
+  {
+    "id": 2,
+    "title": "FilmBox",
+    "description": "Filmová databáze, závěrečný projekt v kurzu JavaScript 1 od Czechitas. Předchystaná stránka s HTML a CSS, kterou jsem doplnila o JavaScript.",
+    "photo": "/filmBox.png",
+    "skills": ["JavaScript"],
+    "links": [
+  {
+    "label": "GitHub",
+    "url": "https://github.com/VendulaKonecna/projekt-FilmBox"
+  },
+  {
+    "label": "Přejít na web",
+    "url": "https://vendulakonecna.github.io/projekt-FilmBox/"
+  }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Zdravá mysl",
+    "description": "Responsivní vícestránkový web, postavený pomocí generátoru Eleventy. Jde o závěrečný projekt kurzu Staň se kóderkou od Czechitas. ",
+    "photo": "/zdravaMysl.png",
+    "skills": ["HTML", "Sass", "UX", "Figma", "Eleventy", "BEM"],
+    "links": [
+  {
+    "label": "GitHub",
+    "url": "https://github.com/VendulaKonecna/Zdrava-mysl"
+  },
+  {
+    "label": "Přejít na web",
+    "url": "https://zdravamysl.netlify.app/"
+  }
+    ]
+    
+  }
+],
+"jobs": [
+  {
+    "id": 0,
+    "title": "Frontend Developer – ABC s.r.o.",
+    "period": "2023 / 01 – 2025 / 03",
+    "description": "Na této pozici jsem se podílel na vývoji webových aplikací a mobilních aplikací a kopal kanály a nasazoval jsem na ně víka.",
+    "skills": ["HTML", "CSS", "JavaScript", "React", "Go", "Node.js", "PHP", "Git", "GitHub", "Gitlab", "VSCode"]
+  },
+  {
+    "id": 1,
+    "title": "Tiskařka",
+    "period": "2013 / 03 – 2017 / 09",
+    "description": "Obsluha ofsetového tiskového stroje Heidelberg. Obsluha sítotiskového stroje (potisk lahví)",
+    "skills": ["Ofsetový tisk", "Sítotisk", "Zaškolování zaměstnanců"]
+  }
+],
+ "metadata": {
         "skills": [
             "HTML",
             "CSS",
+            "Sass",
+            "BEM",
+            "Eleventy",
+            "UX",
+            "Figma",
             "JavaScript",
             "React",
-            "Go",
-            "Node.js",
-            "PHP",
             "Git",
             "GitHub",
-            "Gitlab",
             "VSCode"
         ]
     },
-    "links": [
-        {
-            "label": "GitHub",
-            "url": "https://github.com/sjiamnocna"
-        },
-        {
-            "label": "Gitlab",
-            "url": "https://gitlab.com/sjiamnocna"
-        },
-        {
-            "label": "LinkedIn",
-            "url": "https://linkedin.com/in/sjiamnocna"
-        },
-        {
-            "label": "Portfolio",
-            "url": "https://jancsi.cz"
-        }
-    ]
+"links": [
+    { "label": "GitHub", "url": "https://github.com/VendulaKonecna" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/vendula-konecna" }
+]
 }
